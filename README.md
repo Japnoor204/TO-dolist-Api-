@@ -1,5 +1,5 @@
-📌 Project Description — To-Do List API (Basic CRUD – Mini Version)
-📘 Overview
+ Project Description — To-Do List API (Basic CRUD – Mini Version)
+Overview
 This project is a simple RESTful To-Do List API built using Node.js and Express.js, designed to demonstrate fundamental CRUD (Create, Read, Update, Delete) operations.
 It uses an in-memory JavaScript array to store tasks, making it lightweight, fast, and perfect for beginners learning how APIs work.
 
@@ -43,35 +43,6 @@ task → description of the task
 
 done → task completion status
 
-🛠️ API Endpoints
-1. GET /todos
-Retrieve the list of all tasks.
-
-Response Example:
-
-json
-Copy code
-[
-  { "id": 1, "task": "Learn Node", "done": false }
-]
-2. POST /todos
-Add a new task.
-
-Request Body:
-
-json
-Copy code
-{ "task": "Practice Express" }
-Response:
-
-json
-Copy code
-{
-  "message": "Task created",
-  "todo": { "id": 2, "task": "Practice Express", "done": false }
-}
-3. PATCH /todos/:id
-Mark a task as complete (set done = true).
 
 Example:
 Request:
